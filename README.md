@@ -9,6 +9,8 @@ BusinessPulse is a local-first business analytics app for small businesses. You 
 - **Nothing is invented.** Every figure can be traced back to its formula and rows. If a number can't be calculated, the app tells you why instead of showing 0.
 - **No AI services.** Insights come from fixed, transparent rules that you can read in [config/business_rules.py](config/business_rules.py).
 
+> **No hosted demo.** BusinessPulse is designed to run on your own computer. Follow [Installation and launch](#3-installation-and-launch-windows), then click **Explore the demo** on the Home page to load the fictional sample data.
+
 ### Screenshots
 
 All screenshots use the fictional sample data. The app has a light and a dark theme (switch at the bottom of the sidebar).
