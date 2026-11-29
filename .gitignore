@@ -36,13 +36,12 @@ dist/
 /*.xlsx
 /*.xls
 
-# ---- Private assistant instructions ----
-CLAUDE.md
+# ---- Personal notes kept beside the code ----
+*.local.md
 
-# ---- Editor / AI-assistant / OS clutter ----
+# ---- Editor / OS clutter ----
 .vscode/
 .idea/
-.claude/
 Thumbs.db
 desktop.ini
 .DS_Store
