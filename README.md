@@ -1,5 +1,7 @@
 # BusinessPulse
 
+[![Tests](https://github.com/herchapter190-sketch/BusinessPulse/actions/workflows/tests.yml/badge.svg)](https://github.com/herchapter190-sketch/BusinessPulse/actions/workflows/tests.yml)
+
 **Turn sales and expense spreadsheets into clear, trustworthy business insight — privately, on your own computer.**
 
 BusinessPulse is a local-first business analytics app for small businesses. You upload a CSV or Excel file, it explains any data problems, lets you fix them step by step, and then shows your revenue, expenses, profit and trends on interactive pages.
